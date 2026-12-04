@@ -56,7 +56,7 @@ export default function App() {
               <div className="project-copy">
                 <p className="eyebrow">SQLite on desktop</p>
                 <h3 id="clade">Clade</h3>
-                <p>I built Clade to organize documents for Angus Trucking LLC and link them to the records they belong to. It’s a relational database application with a schema you define through templates. Fields can be inherited, and links can restrict which record types they point to. The desktop app uses SQLite. Clade Web stores its data in IndexedDB and rejects stale saves from another tab.</p>
+                <p>I built Clade to organize documents for US Freight Lanes and link them to the records they belong to. It’s a relational database application with a schema you define through templates. Fields can be inherited, and links can restrict which record types they point to. The desktop app uses SQLite. Clade Web stores its data in IndexedDB and rejects stale saves from another tab.</p>
                 <a className="text-link" href={github + '/clade-web#readme'}>Read about Clade <span aria-hidden="true">↗</span></a>
               </div>
             </article>
@@ -99,15 +99,15 @@ export default function App() {
             <div className="section-head"><span className="index" aria-hidden="true">02 /</span><h2 id="experience-title">Experience</h2></div>
             <div className="experience-list">
               <article className="experience-row">
-                <div><p className="eyebrow">Operations &amp; business systems</p><h3>Angus Trucking LLC</h3></div>
+                <div><p className="eyebrow">Operations &amp; business systems</p><h3>US Freight Lanes</h3></div>
                 <div className="experience-details">
                   <div>
                     <h4>From shipping paperwork to payroll</h4>
-                    <p>When Angus Trucking LLC hauled crude oil from wells to refineries, drivers turned in handwritten shipping forms that showed how much oil they moved. I trained a TensorFlow model to read those forms and used Google Apps Script to send the data to a spreadsheet. The spreadsheet calculated what customers owed us and what we owed our drivers. At our peak, seven drivers hauled two loads each per day.</p>
+                    <p>When US Freight Lanes hauled crude oil from wells to refineries, drivers turned in handwritten shipping forms that showed how much oil they moved. I trained a TensorFlow model to read those forms and used Google Apps Script to send the data to a spreadsheet. The spreadsheet calculated what customers owed us and what we owed our drivers. At our peak, seven drivers hauled two loads each per day.</p>
                   </div>
                   <div>
                     <h4>Designing Clade</h4>
-                    <p>I built <a className="text-link" href="#clade">Clade</a> because compliance, dispatch, and accounting at Angus Trucking LLC all needed the same records. In Clade, a load record holds the shipment dates and paperwork. It links to the driver, equipment, and invoice by record ID, so I can follow a shipment from dispatch through payment without entering the same information twice.</p>
+                    <p>I built <a className="text-link" href="#clade">Clade</a> because compliance, dispatch, and accounting at US Freight Lanes all needed the same records. In Clade, a load record holds the shipment dates and paperwork. It links to the driver, equipment, and invoice by record ID, so I can follow a shipment from dispatch through payment without entering the same information twice.</p>
                     <p>I kept the trucking setup out of the application code. Templates define the fields on each record and control which types of records it can link to. Another organization can set up its own workflow without changing the code. Clade is free to use.</p>
                   </div>
                 </div>
@@ -118,7 +118,7 @@ export default function App() {
 
         <section className="section wrap about" id="about" aria-labelledby="about-title">
           <div className="section-head"><span className="index" aria-hidden="true">03 /</span><h2 id="about-title">About me</h2></div>
-          <p>At Angus Trucking LLC, I build software for work I also handle day to day. I trained in full-stack development at the University of Utah and worked in technical support, where I reproduced software defects and documented them for engineering. I still approach bugs that way in my own projects.</p>
+          <p>At US Freight Lanes, I build software for work I also handle day to day. I trained in full-stack development at the University of Utah and worked in technical support, where I reproduced software defects and documented them for engineering. I still approach bugs that way in my own projects.</p>
           <a className="text-link" href={github}>Find me on GitHub <span aria-hidden="true">↗</span></a>
         </section>
       </main>
